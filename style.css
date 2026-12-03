@@ -468,3 +468,32 @@ footer {
         grid-template-columns: minmax(0, 350px);
     }
 }
+
+/* EXTRA WEBSITE DETAILS */
+
+.coming-soon {
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 90px;
+    background: #dedfca;
+    opacity: 0.8;
+}
+
+.product-bottom button:disabled {
+    background: #aaa990;
+    color: #fffdf7;
+    cursor: not-allowed;
+}
+
+.facts-section {
+    background: #eee7d6;
+}
+
+footer p:first-child {
+    font-family: 'Playfair Display', serif;
+    font-size: 20px;
+    font-weight: bold;
+    letter-spacing: 3px;
+}
