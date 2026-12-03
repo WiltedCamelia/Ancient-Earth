@@ -1,117 +1,406 @@
 
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <title>Ancient Earth | Prehistoric Plushies</title>
+    <meta name="description" content="Ancient Earth - Handmade prehistoric dinosaur plushies and custom prehistoric companions.">
 
+    <title>Ancient Earth | Prehistoric Companions</title>
+
+    <!-- Website styling -->
     <link rel="stylesheet" href="style.css">
+
+    <!-- Website functionality -->
     <script src="script.js" defer></script>
 </head>
 
 <body>
 
+    <!-- =========================
+         HEADER
+    ========================== -->
+
     <header>
+
         <div class="logo">
             <span>🦖</span> ANCIENT EARTH
         </div>
 
         <nav>
-            <a href="#home">Home</a>
-            <a href="#shop">Shop</a>
-            <a href="#about">About</a>
-            <a href="#contact">Contact</a>
+            <a href="#home">HOME</a>
+            <a href="#shop">COLLECTION</a>
+            <a href="#about">OUR STORY</a>
+            <a href="#contact">CONTACT</a>
         </nav>
 
         <button class="cart-button" onclick="showCart()">
-            Cart (<span id="cart-count">0</span>)
+            CART (<span id="cart-count">0</span>)
         </button>
+
     </header>
 
-    <main>
-        <section class="hero" id="home">
-            <div class="hero-content">
-                <p class="eyebrow">A LITTLE PIECE OF PREHISTORY</p>
 
-                <h1>Discover your<br>
-                    prehistoric friend.</h1>
+    <main>
+
+        <!-- =========================
+             HERO SECTION
+        ========================== -->
+
+        <section class="hero" id="home">
+
+            <div class="hero-content">
+
+                <p class="eyebrow">
+                    ✦ PREHISTORIC COMPANIONS ✦
+                </p>
+
+                <h1>
+                    A little piece of<br>
+                    prehistory.
+                </h1>
 
                 <p>
-                    Bringing ancient creatures back to life,
-                    one plushie at a time.
+                    Discover a world millions of years in the making.
+                    From ancient predators to gentle giants,
+                    find your very own prehistoric companion.
                 </p>
 
                 <a href="#shop" class="shop-button">
-                    Explore our collection
+                    EXPLORE THE COLLECTION →
                 </a>
+
             </div>
+
         </section>
 
+
+        <!-- =========================
+             INTRODUCTION
+        ========================== -->
+
         <section class="shop-section" id="shop">
+
             <div class="section-heading">
-                <p class="eyebrow">THE COLLECTION</p>
-                <h2>Meet the dinosaurs</h2>
-                <p>Small friends from a very big past.</p>
+
+                <p class="eyebrow">
+                    ✦ THE ANCIENT COLLECTION ✦
+                </p>
+
+                <h2>
+                    Meet your new companions.
+                </h2>
+
+                <p>
+                    Inspired by the fascinating creatures
+                    that once roamed our planet.
+                </p>
+
+            </div>
+
+
+            <!-- PRODUCT GRID -->
+
+            <div class="product-grid">
+
+
+                <!-- UTAHRAPTOR -->
+
+                <article class="product-card">
+
+                    <div class="product-image">
+
+                        <img
+                            src="images/utahraptor.jpg"
+                            alt="Ancient Earth Utahraptor dinosaur plushie"
+                        >
+
+                    </div>
+
+                    <div class="product-info">
+
+                        <p class="product-type">
+                            CRETACEOUS PERIOD
+                        </p>
+
+                        <h3>
+                            Utahraptor
+                        </h3>
+
+                        <p>
+                            A fascinating prehistoric predator
+                            turned into an adorable plush companion.
+                            Meet the first member of our collection!
+                        </p>
+
+                        <div class="product-bottom">
+
+                            <span class="price">
+                                Coming soon
+                            </span>
+
+                            <button onclick="addToCart('Utahraptor')">
+                                ADD TO CART
+                            </button>
+
+                        </div>
+
+                    </div>
+
+                </article>
+
+
+                <!-- FUTURE PRODUCT -->
+
+                <article class="product-card">
+
+                    <div class="product-image">
+
+                        <div class="coming-soon">
+                            🦴
+                        </div>
+
+                    </div>
+
+                    <div class="product-info">
+
+                        <p class="product-type">
+                            MORE SPECIES TO COME
+                        </p>
+
+                        <h3>
+                            Coming Soon
+                        </h3>
+
+                        <p>
+                            New prehistoric friends are being
+                            brought back to life. Keep an eye
+                            out for our upcoming collection!
+                        </p>
+
+                        <div class="product-bottom">
+
+                            <span class="price">
+                                In development
+                            </span>
+
+                            <button disabled>
+                                COMING SOON
+                            </button>
+
+                        </div>
+
+                    </div>
+
+                </article>
+
+
+            </div>
+
+        </section>
+
+
+        <!-- =========================
+             ABOUT US
+        ========================== -->
+
+        <section class="about-section" id="about">
+
+            <div>
+
+                <p class="eyebrow">
+                    ✦ THE STORY BEHIND ANCIENT EARTH ✦
+                </p>
+
+                <h2>
+                    Bringing the past back to life.
+                </h2>
+
+                <p>
+                    Ancient Earth is a small plushie business
+                    inspired by the incredible creatures that
+                    lived millions of years ago.
+                </p>
+
+                <br>
+
+                <p>
+                    From the smallest prehistoric animals
+                    to the largest dinosaurs, we believe
+                    every creature deserves a little love.
+                </p>
+
+                <br>
+
+                <p>
+                    Our goal is to create unique, custom
+                    prehistoric plushies that combine
+                    creativity, curiosity and a love
+                    for ancient life.
+                </p>
+
+            </div>
+
+            <div class="about-decoration">
+                🦴
+            </div>
+
+        </section>
+
+
+        <!-- =========================
+             PREHISTORIC FACTS
+        ========================== -->
+
+        <section class="shop-section facts-section">
+
+            <div class="section-heading">
+
+                <p class="eyebrow">
+                    ✦ A LITTLE PREHISTORIC KNOWLEDGE ✦
+                </p>
+
+                <h2>
+                    Millions of years of wonder.
+                </h2>
+
+                <p>
+                    Every dinosaur has a story worth discovering.
+                </p>
+
             </div>
 
             <div class="product-grid">
 
                 <article class="product-card">
-                    <div class="product-image">
-                        <img src="images/utahraptor.jpg"
-                             alt="Utahraptor plushie">
-                    </div>
 
                     <div class="product-info">
-                        <p class="product-type">DROMAEOSAURIDAE</p>
-                        <h3>Utahraptor</h3>
-                        <p>
-                            Meet your new prehistoric companion!
-                            A custom-made dinosaur plushie.
+
+                        <p class="product-type">
+                            TRIASSIC
                         </p>
 
-                        <div class="product-bottom">
-                            <span class="price">Coming soon</span>
-                            <button onclick="addToCart('Utahraptor')">
-                                Add to cart
-                            </button>
-                        </div>
+                        <h3>
+                            The Beginning
+                        </h3>
+
+                        <p>
+                            The Triassic Period saw the earliest
+                            dinosaurs emerge, alongside many
+                            other fascinating prehistoric animals.
+                        </p>
+
                     </div>
+
+                </article>
+
+
+                <article class="product-card">
+
+                    <div class="product-info">
+
+                        <p class="product-type">
+                            JURASSIC
+                        </p>
+
+                        <h3>
+                            The Giants
+                        </h3>
+
+                        <p>
+                            Enormous sauropods and many other
+                            incredible dinosaurs roamed the
+                            ancient landscapes.
+                        </p>
+
+                    </div>
+
+                </article>
+
+
+                <article class="product-card">
+
+                    <div class="product-info">
+
+                        <p class="product-type">
+                            CRETACEOUS
+                        </p>
+
+                        <h3>
+                            The Final Age
+                        </h3>
+
+                        <p>
+                            Some of the most recognisable
+                            dinosaurs lived during this period,
+                            including Tyrannosaurus rex.
+                        </p>
+
+                    </div>
+
                 </article>
 
             </div>
+
         </section>
 
-        <section class="about-section" id="about">
-            <div>
-                <p class="eyebrow">OUR STORY</p>
-                <h2>A world millions of years in the making.</h2>
-                <p>
-                    Ancient Earth is a small plushie business
-                    inspired by prehistoric life. Our goal is to
-                    turn fascinating ancient creatures into
-                    adorable companions that everyone can enjoy.
-                </p>
-            </div>
-            <div class="about-decoration">🦴</div>
-        </section>
+
+        <!-- =========================
+             CONTACT
+        ========================== -->
 
         <section class="contact-section" id="contact">
-            <p class="eyebrow">GET IN TOUCH</p>
-            <h2>Have a question?</h2>
-            <p>We'd love to hear from you!</p>
-        <a href="https://mail.google.com/mail/?view=cm&fs=1&to=koifishburden@gmail.com&su=Ancient%20Earth%20Enquiry" target="_blank" rel="noopener noreferrer">
-    Contact us
-</a>
+
+            <p class="eyebrow">
+                ✦ WE'D LOVE TO HEAR FROM YOU ✦
+            </p>
+
+            <h2>
+                Have a question?
+            </h2>
+
+            <p>
+                Interested in a plushie or have a custom
+                prehistoric creature in mind?
+                Get in touch!
+            </p>
+
+            <a
+                href="https://mail.google.com/mail/?view=cm&fs=1&to=koifishburden@gmail.com&su=Ancient%20Earth%20Enquiry"
+                target="_blank"
+                rel="noopener noreferrer"
+            >
+                CONTACT ANCIENT EARTH →
+            </a>
+
         </section>
+
     </main>
 
+
+    <!-- =========================
+         FOOTER
+    ========================== -->
+
     <footer>
-        <p>© 2026 Ancient Earth. All rights reserved.</p>
-        <p>Made with love and a little bit of prehistory. 🦕</p>
+
+        <p>
+            🦖 ANCIENT EARTH
+        </p>
+
+        <p>
+            Bringing prehistoric creatures back to life,
+            one plushie at a time.
+        </p>
+
+        <p>
+            © 2026 Ancient Earth. All rights reserved.
+        </p>
+
     </footer>
+
 
 </body>
 </html>
